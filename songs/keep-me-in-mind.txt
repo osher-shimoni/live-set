@@ -1,5 +1,6 @@
 title: Keep Me In Mind
 key: F
+recording key: G#
 demo: demo.m4a
 tags:
 bpm:

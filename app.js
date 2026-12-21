@@ -243,9 +243,10 @@ function renderSong(song) {
         <span class="big" aria-label="Song ${idx + 1} of ${setlist.length}">${String(idx + 1).padStart(2, '0')}</span>
         <div>
           <h1>${esc(song.title)}</h1>
-          <div class="facts">${[song.cover ? song.meta.artist : 'Original', song.meta.key && 'Key of ' + song.meta.key, ...song.tags, song.meta.bpm && song.meta.bpm + ' bpm', song.meta.time, song.meta.length].filter(Boolean).map(esc).join('  ·  ')}</div>
+          <div class="facts">${[song.cover ? song.meta.artist : 'Original', ...song.tags, song.meta.bpm && song.meta.bpm + ' bpm', song.meta.time, song.meta.length].filter(Boolean).map(esc).join('  ·  ')}</div>
         </div>
       </div>
+      ${song.meta.key ? `<p class="keys"><span>We play it in <b>${esc(song.meta.key)}</b></span>${song.meta['recording key'] ? `<span>${song.meta.demo ? 'Demo' : 'Recording'} is in <b>${esc(song.meta['recording key'])}</b></span>` : ''}</p>` : ''}
       ${song.meta.notes ? `<p class="notes">${esc(song.meta.notes)}</p>` : ''}
       ${song.meta.demo || song.meta.recording ? `<div class="demo">
         <button id="dplay" aria-label="Play demo">${ICON.play}</button>
@@ -254,7 +255,6 @@ function renderSong(song) {
         <span id="dtime">0:00</span>
       </div>` : ''}
     </div>
-    ${!song.arranged ? `<p class="tbd">${song.lines.length ? 'Arrangement not added yet' : 'Lyrics and arrangement not added yet'}</p>` : ''}
     <div class="legend"${song.arranged ? '' : ' hidden'}>${song.instruments.map(i => `
       <span class="chip" data-id="${esc(i.id)}" style="--c:${esc(i.color)}">
         <span class="nm">${esc(i.name)}</span>
@@ -384,7 +384,6 @@ addEventListener('hashchange', route);
         if (m) band[m[1].trim().toLowerCase()] = m[2];
       }
     }
-    if (band.title) $('home').textContent = band.short || band.title;
     const texts = await Promise.all(files.map(f => fetch('songs/' + f, { cache: 'no-cache' }).then(r => r.ok ? r.text() : Promise.reject(new Error(f + ' ' + r.status)))));
     setlist = texts.map((t, i) => parseSong(t, files[i], band.roster));
     songs = new Map(setlist.map(s => [s.id, s]));

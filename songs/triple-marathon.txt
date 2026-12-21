@@ -1,6 +1,7 @@
 title: Triple Marathon
 artist: Medium Build
 key: A
+recording key: C#
 recording: demo.mp3
 bpm:
 tags:

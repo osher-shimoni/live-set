@@ -1,5 +1,6 @@
 title: The End
 key: F
+recording key: C#
 recording: demo.m4a
 tags:
 bpm:

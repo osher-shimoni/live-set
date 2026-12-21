@@ -1,6 +1,7 @@
 title: Dragon Dance
 artist: The Man The Myth The Meatslab
 key: F#
+recording key: F#
 recording: demo.mp3
 bpm:
 tags:

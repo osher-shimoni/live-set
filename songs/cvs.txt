@@ -1,22 +1,23 @@
 title: CVS
 key: F
+recording key: C
 demo: demo.m4a
 // "all" = every instrument except the singers.
 // Guitar parts below assume the acoustic is the guitar in verse 1 and the dropout.
 
 [Intro]
-> all
+// > all
 (Instrumental)
 
 [Verse 1]
-> vox | ac | bass | drums
+// > vox | ac | bass | drums
 Stone cold on a Saturday night and I haven’t left the city yet
 The bar’s closed so I’ll call it a night and now I’m pulling out a cigarette
 Pissed off ’cause I don’t have a light and now I gotta hit the CVS
 It’s all fine, I’ll just stay in tonight and write a song about you again
 
 [Chorus]
-> vox | bgv | all
+// > vox | bgv | all
 Now I gotta waste my time
 ’Cause you can’t decide if I’m a risk you’re willing to take
 At the end of my life I’ll be happy if I
@@ -43,7 +44,7 @@ Filler words because I don’t have lyrics yet
 This would be the second line of the bridge
 
 [Chorus — dropout]
-> vox | ac: alone
+// > vox | ac: alone
 Now I gotta waste my time
 ’Cause you can’t decide if I’m a risk you’re willing to take
 At the end of my life I’ll be happy if I
@@ -52,5 +53,5 @@ Ooh
 Ooh
 
 [Outro]
-> all
+// > all
 (Instrumental)

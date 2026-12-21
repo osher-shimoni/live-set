@@ -1,6 +1,7 @@
 title: Star Star
 artist: The Frames
 key: A
+recording key: E
 recording: demo.mp3
 bpm:
 tags:

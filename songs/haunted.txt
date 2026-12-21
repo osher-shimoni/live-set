@@ -1,5 +1,6 @@
 title: Haunted
 key: A
+recording key: G#
 recording: demo.m4a
 bpm:
 tags:
