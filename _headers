@@ -1,0 +1,3 @@
+# Netlify: keep every page and file out of search engines
+/*
+  X-Robots-Tag: noindex, nofollow, noarchive
