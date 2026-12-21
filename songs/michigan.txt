@@ -5,7 +5,7 @@ recording key: Bb
 recording: demo.mp3
 bpm:
 tags:
-notes:
+note: We’re adding drums and a breakdown section at the end, and pruning the riffing interludes from the original.
 
 // HOW TO FILL THIS IN
 // Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only

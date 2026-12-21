@@ -5,7 +5,8 @@ recording key: E
 recording: demo.mp3
 bpm:
 tags:
-notes:
+note: Crowd singalong. We build the energy throughout the song and end with a big breakdown.
+note: Reference: around 3:00 in the recording, where the song starts to build in intensity. Picture that, but way bigger.
 
 // HOW TO FILL THIS IN
 // Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only

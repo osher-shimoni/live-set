@@ -24,7 +24,7 @@ const colourFor = (id, i) => (PALETTE.find(([re]) => re.test(id)) || [0, EXTRA[i
 // ---------- song file parser ----------
 // See README.md for the format.
 function parseSong(text, file, roster = []) {
-  const song = { file, meta: {}, instruments: roster.map(x => ({ ...x })), sections: [] };
+  const song = { file, meta: {}, notes: [], instruments: roster.map(x => ({ ...x })), sections: [] };
   const inst = id => {
     let x = song.instruments.find(i => i.id === id);
     if (!x) { x = { id, name: id, color: colourFor(id, song.instruments.length) }; song.instruments.push(x); }
@@ -47,7 +47,11 @@ function parseSong(text, file, roster = []) {
 
     if (mode === 'meta') {
       const m = line.match(/^([\w ]+):\s*(.*)$/);
-      if (m) song.meta[m[1].trim().toLowerCase()] = m[2];
+      if (m) {
+        const k = m[1].trim().toLowerCase();
+        if (k === 'note' || k === 'notes') { if (m[2].trim()) song.notes.push(m[2].trim()); }
+        else song.meta[k] = m[2];
+      }
       continue;
     }
     if (mode === 'inst') {
@@ -246,14 +250,17 @@ function renderSong(song) {
           <div class="facts">${[song.cover ? song.meta.artist : 'Original', ...song.tags, song.meta.bpm && song.meta.bpm + ' bpm', song.meta.time, song.meta.length].filter(Boolean).map(esc).join('  ·  ')}</div>
         </div>
       </div>
-      ${song.meta.key ? `<p class="keys"><span>We play it in <b>${esc(song.meta.key)}</b></span>${song.meta['recording key'] ? `<span>${song.meta.demo ? 'Demo' : 'Recording'} is in <b>${esc(song.meta['recording key'])}</b></span>` : ''}</p>` : ''}
-      ${song.meta.notes ? `<p class="notes">${esc(song.meta.notes)}</p>` : ''}
       ${song.meta.demo || song.meta.recording ? `<div class="demo">
         <button id="dplay" aria-label="Play demo">${ICON.play}</button>
         <span class="dl">${song.meta.demo ? 'Demo' : 'Recording'}</span>
         <input id="dseek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek demo">
         <span id="dtime">0:00</span>
       </div>` : ''}
+      ${(() => {
+        const rk = song.meta['recording key'], k = song.meta.key;
+        const list = [...(rk && k && rk !== k ? [`The ${song.meta.demo ? 'demo' : 'recording'} is in ${rk}. We play it in ${k}.`] : []), ...song.notes];
+        return list.length ? `<div class="notes"><h2>Notes</h2><ul>${list.map(n => `<li>${esc(n)}</li>`).join('')}</ul></div>` : '';
+      })()}
     </div>
     <div class="legend"${song.arranged ? '' : ' hidden'}>${song.instruments.map(i => `
       <span class="chip" data-id="${esc(i.id)}" style="--c:${esc(i.color)}">

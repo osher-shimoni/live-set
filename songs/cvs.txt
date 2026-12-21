@@ -1,6 +1,8 @@
 title: CVS
 key: F
 recording key: C
+note: New bridge: after the chorus, we stay on the 4–5 progression for 16 bars. Then a chorus where everyone drops out and builds back in on “find a way around this heartbreak.”
+note: A recording in the new key, with this section included, is coming soon.
 demo: demo.m4a
 // "all" = every instrument except the singers.
 // Guitar parts below assume the acoustic is the guitar in verse 1 and the dropout.

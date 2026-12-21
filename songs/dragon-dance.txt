@@ -5,7 +5,7 @@ recording key: F#
 recording: demo.mp3
 bpm:
 tags:
-notes:
+note: We’ll likely cut much of the instrumental outro and do a solo breakdown section instead.
 
 // HOW TO FILL THIS IN
 // Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only

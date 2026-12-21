@@ -1,5 +1,5 @@
 title: Keep Me In Mind
-key: F
+key: G#
 recording key: G#
 demo: demo.m4a
 tags:

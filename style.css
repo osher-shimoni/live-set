@@ -60,10 +60,11 @@ ol.setlist a:hover .st{text-decoration:underline;text-underline-offset:4px;text-
 .title-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(14px,2.5vw,22px);align-items:start}
 .big{font-size:clamp(56px,10vw,84px);line-height:.86;font-weight:300;color:var(--faint);letter-spacing:-.045em;font-variant-numeric:tabular-nums}
 .title-row h1{margin-top:clamp(2px,.6vw,6px)}
-.keys{display:flex;flex-wrap:wrap;gap:6px 10px;margin:18px 0 0;font-size:14px;color:var(--dim)}
-.keys span{border:1px solid var(--line);border-radius:6px;padding:4px 10px}
-.keys b{color:var(--ink);font-weight:600}
-.notes{color:var(--dim);font-size:14px;margin:6px 0 0;max-width:60ch}
+.notes{margin:22px 0 0;max-width:62ch}
+.notes h2{margin:0 0 6px;font-size:12px;font-weight:600;color:var(--dim);letter-spacing:0}
+.notes ul{margin:0;padding:0;list-style:none}
+.notes li{position:relative;padding-left:14px;margin:4px 0;font-size:14px;line-height:1.5;color:var(--ink)}
+.notes li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:1px;background:var(--faint)}
 .demo{display:flex;align-items:center;gap:14px;margin-top:24px;padding:10px 16px 10px 10px;border:1px solid var(--line);border-radius:999px;max-width:520px}
 #dplay{flex:none;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center}
 .dl{font-size:13px;font-weight:500}
