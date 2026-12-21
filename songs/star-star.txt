@@ -6,6 +6,7 @@ recording: demo.mp3
 bpm:
 tags:
 note: Crowd singalong. We build the energy throughout the song and end with a big breakdown.
+note: Mostly we’ll play the refrain (“Star star, teach me how to shine”) several times rather than the whole song. A recording of this arrangement is coming soon.
 note: Reference: around 3:00 in the recording, where the song starts to build in intensity. Picture that, but way bigger.
 
 // HOW TO FILL THIS IN
