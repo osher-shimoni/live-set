@@ -1,0 +1,49 @@
+title: The End
+key: F
+recording: demo.m4a
+tags:
+bpm:
+notes:
+
+// HOW TO FILL THIS IN
+// Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only
+//   who plays. Add what they play after a colon: "> vox | ac: strummed 8ths | drums: brushes".
+//   "> all" = every instrument except the singers. It stays that way until the next ">" line.
+//   Ids: vox (vocals), bgv (backing vocals), ac (acoustic), el (electric), bass, drums,
+//   aux (banjo / mandolin / acoustic 2).
+// Mid-section changes: put a ">" line right before the lyric where it happens.
+//   "> + el: lead fill" adds or changes one; "> - drums" drops one out.
+
+[Verse 1]
+// > vox | bgv | ac | el | bass | drums | aux
+Call me again
+Call me again
+Call me again
+Call me again
+
+[Interlude]
+// > vox | bgv | ac | el | bass | drums | aux
+(Electric guitar solo)
+
+[Verse 2]
+// > vox | bgv | ac | el | bass | drums | aux
+Call me a friend
+Call me a friend
+Call me a friend
+Call me a friend
+
+[Breakdown]
+// > vox | bgv | ac | el | bass | drums | aux
+Call me at midnight
+My time
+No I don’t care
+I’ll always be up waiting for you
+Call me at midnight
+My time
+No I don’t care
+I’ll always be up waiting for you
+
+[Outro]
+// > vox | bgv | ac | el | bass | drums | aux
+Call this the end
+Call this the end

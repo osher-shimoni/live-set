@@ -1,0 +1,73 @@
+title: Dragon Dance
+artist: The Man The Myth The Meatslab
+key: F#
+recording: demo.mp3
+bpm:
+tags:
+notes:
+
+// HOW TO FILL THIS IN
+// Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only
+//   who plays. Add what they play after a colon: "> vox | ac: strummed 8ths | drums: brushes".
+//   "> all" = every instrument except the singers. It stays that way until the next ">" line.
+//   Ids: vox (vocals), bgv (backing vocals), ac (acoustic), el (electric), bass, drums,
+//   aux (banjo / mandolin / acoustic 2).
+// Mid-section changes: put a ">" line right before the lyric where it happens.
+//   "> + el: lead fill" adds or changes one; "> - drums" drops one out.
+// LYRICS: delete the empty sections below, then paste the lyrics exactly as you copied them.
+//   Lyrics-site format works as-is: [Verse 1] headings, singer names and links get cleaned up.
+
+[Verse 1: Jamie Clarke]
+Dragon dance
+Never could try our best
+So hold the branch
+Swinging
+Memories
+Falling at your feet
+So I take your hand
+Swinging
+
+[Chorus: Jamie Clarke]
+Won't you come 'round
+Steal the words from out my mouth
+We'll play the old songs
+Sing 'em loud
+Anything to drown it out
+I'd swing my sword and take them down
+I'd swing my sword for you right now
+But don't leave me like this
+Don't leave me like this
+Don't leave me like this
+Don't leave me like this
+
+[Verse 2: Jamie Clarke]
+I would run
+To the old [?]
+Where you brought [?]
+But if you ask what comes next
+So hit replay
+'Til the fire rolls out
+And I sink my teeth
+Into your brow
+
+[Chorus: Jamie Clarke & Morgan Harper-Jones]
+Won't you come 'round
+Steal the words from out my mouth
+We'll play the old songs
+Sing 'em loud
+Anything to drown it out
+I'd swing my sword and take them down
+I'd swing my sword for you right now
+But don't leave me like this
+Don't leave me like this
+Don't leave me like this
+Don't leave me like this
+
+[Post-Chorus: Jamie Clarke]
+But all good rising
+But all good rising
+But all good rising
+But all good rising
+But all good rising
+But all good rising
+So don't leave me like this

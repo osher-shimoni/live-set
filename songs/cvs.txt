@@ -1,0 +1,56 @@
+title: CVS
+key: F
+demo: demo.m4a
+// "all" = every instrument except the singers.
+// Guitar parts below assume the acoustic is the guitar in verse 1 and the dropout.
+
+[Intro]
+> all
+(Instrumental)
+
+[Verse 1]
+> vox | ac | bass | drums
+Stone cold on a Saturday night and I haven’t left the city yet
+The bar’s closed so I’ll call it a night and now I’m pulling out a cigarette
+Pissed off ’cause I don’t have a light and now I gotta hit the CVS
+It’s all fine, I’ll just stay in tonight and write a song about you again
+
+[Chorus]
+> vox | bgv | all
+Now I gotta waste my time
+’Cause you can’t decide if I’m a risk you’re willing to take
+At the end of my life I’ll be happy if I
+Can find a way around this heartbreak
+Ooh
+Ooh
+
+[Verse 2]
+Code red, shot straight to my head when I think about you and him
+My, my, I got caught in a lie when I said that I was cool with it
+I’m fine with you taking your time but I’ve really started losing it
+It’s not like we’ve been on for a while but I hate to think I ruined it
+
+[Chorus]
+Now I gotta waste my time
+’Cause you can’t decide if I’m a risk you’re willing to take
+At the end of my life I’ll be happy if I
+Can find a way around this heartbreak
+Ooh
+Ooh
+
+[Bridge]
+Filler words because I don’t have lyrics yet
+This would be the second line of the bridge
+
+[Chorus — dropout]
+> vox | ac: alone
+Now I gotta waste my time
+’Cause you can’t decide if I’m a risk you’re willing to take
+At the end of my life I’ll be happy if I
+Can find a way around this heartbreak
+Ooh
+Ooh
+
+[Outro]
+> all
+(Instrumental)

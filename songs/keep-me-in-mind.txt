@@ -1,0 +1,57 @@
+title: Keep Me In Mind
+key: F
+demo: demo.m4a
+tags:
+bpm:
+notes:
+
+// HOW TO FILL THIS IN
+// Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only
+//   who plays. Add what they play after a colon: "> vox | ac: strummed 8ths | drums: brushes".
+//   "> all" = every instrument except the singers. It stays that way until the next ">" line.
+//   Ids: vox (vocals), bgv (backing vocals), ac (acoustic), el (electric), bass, drums,
+//   aux (banjo / mandolin / acoustic 2).
+// Mid-section changes: put a ">" line right before the lyric where it happens.
+//   "> + el: lead fill" adds or changes one; "> - drums" drops one out.
+
+[Verse 1]
+// > vox | bgv | ac | el | bass | drums | aux
+General admission
+To a band you like
+I got a ticket
+’Cause I thought you might
+I ran out weeping
+Past the opener’s band
+Too scared to see him
+Holding your hand
+
+[Chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+I’m seeing faces
+Every night
+You’re going places
+Will you keep me in mind?
+
+[Verse 2]
+// > vox | bgv | ac | el | bass | drums | aux
+Post Halloween
+Shit hits the fan
+Holes in my teeth / I get no sleep
+I hate where I am
+
+[Chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+I’m seeing faces
+Every night
+You’re going places
+Will you keep me in mind?
+I’ll push you farther
+With tears in my eyes
+I hope it gets harder
+To keep me in mind
+
+[Breakdown]
+// > vox | bgv | ac | el | bass | drums | aux
+
+[Outro]
+// > vox | bgv | ac | el | bass | drums | aux

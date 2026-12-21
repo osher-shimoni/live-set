@@ -1,0 +1,26 @@
+title: Osher Shimoni – Live Band Setlist
+short: Osher Shimoni
+
+band:
+// id   | name                           | colour
+vox     | Vocals                         | #e08a80
+bgv     | Backing vocals                 | #d8a8c0
+ac      | Acoustic guitar                | #c9a46e
+el      | Electric guitar                | #8fbf8a
+bass    | Bass                           | #7f9fc4
+drums   | Drums                          | #a9a9a6
+aux     | Banjo / mandolin / acoustic 2  | #b49be0
+
+songs:
+// in the order you play them
+cvs.txt
+dragon-dance.txt
+keep-me-in-mind.txt
+ice-cream.txt
+hannah.txt
+swimming-pool.txt
+haunted.txt
+the-end.txt
+triple-marathon.txt
+michigan.txt
+star-star.txt

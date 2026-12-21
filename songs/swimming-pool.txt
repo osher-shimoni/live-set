@@ -1,0 +1,84 @@
+title: Swimming Pool
+key: B
+recording: demo.m4a
+bpm:
+tags:
+notes:
+
+// HOW TO FILL THIS IN
+// Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only
+//   who plays. Add what they play after a colon: "> vox | ac: strummed 8ths | drums: brushes".
+//   "> all" = every instrument except the singers. It stays that way until the next ">" line.
+//   Ids: vox (vocals), bgv (backing vocals), ac (acoustic), el (electric), bass, drums,
+//   aux (banjo / mandolin / acoustic 2).
+// Mid-section changes: put a ">" line right before the lyric where it happens.
+//   "> + el: lead fill" adds or changes one; "> - drums" drops one out.
+
+[Verse 1]
+// > vox | bgv | ac | el | bass | drums | aux
+Saw your house on the front of the paper
+I hate reading the news
+In a photo of one of your neighbors
+A kid died in their swimming pool
+I don’t mean to bring that up
+I just wanna say I miss you
+I ain’t been around there much since
+The last time I kissed you
+We’re plenty years on
+And mile upon mile
+Something ’bout the first one tends
+To stick around awhile
+
+[Pre-chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+I’ll find a way to turn a good thing to a bad one
+It’s a habit that I can’t seem to break
+I can’t get away from you and you may never let me
+It’s a memory that I can’t seem to shake
+
+[Chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+I’m caught in this cycle
+Of winding up at your door
+God break off this collar let it
+Rattle off on the floor
+It’s in and out with the seasons
+When it rains then baby it pours
+But I’ll scream it till I believe it
+I’m not loving you anymore
+
+[Verse 2]
+// > vox | bgv | ac | el | bass | drums | aux
+Flashback to the night that I met you
+I was acting a fool
+Said things that I wouldn’t repeat now
+’Cause I thought it was cool
+What’s gotten into me
+I’m not this sentimental
+At least not usually
+At least not surface level
+
+[Pre-chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+I’ve been around enough to know that this is stupid, but I do it
+In spite of all the pain
+By now you’d think that I’d be up and out the water
+But it’s harder when nothing here has changed
+
+[Chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+I’m caught in this cycle
+Of winding up at your door
+Spinning out like a vinyl till it
+Crashes down to the floor
+It’s in and out with the seasons
+When it rains then baby it pours
+But I’ll scream it till I believe it
+I’m not loving you anymore
+
+[Outro]
+// > vox | bgv | ac | el | bass | drums | aux
+I’m caught in this cycle
+Of winding up at your door
+Rising up like a tidal wave that
+Crashes down on the shore

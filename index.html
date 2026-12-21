@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Setlist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <a href="#" id="home">Setlist</a>
+  <nav id="songnav" hidden>
+    <a id="prev" href="#">‹ Prev</a>
+    <a id="next" href="#">Next ›</a>
+  </nav>
+</header>
+
+<main id="view"><p class="note">Loading setlist…</p></main>
+
+<footer id="transport" hidden>
+  <button id="play" aria-label="Play">▶</button>
+  <span id="clock">0:00 / 0:00</span>
+  <input id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek">
+  <button id="solo-ind" hidden></button>
+  <label id="follow-wrap"><input id="follow" type="checkbox" checked> Follow</label>
+  <span id="loadmsg"></span>
+</footer>
+<div id="toast" role="status"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

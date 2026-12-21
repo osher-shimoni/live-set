@@ -1,0 +1,72 @@
+title: Dog in the Road
+key: C#
+bpm:
+tags:
+notes:
+
+// HOW TO FILL THIS IN
+// Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only
+//   who plays. Add what they play after a colon: "> vox | ac: strummed 8ths | drums: brushes".
+//   "> all" = every instrument except the singers. It stays that way until the next ">" line.
+//   Ids: vox (vocals), bgv (backing vocals), ac (acoustic), el (electric), bass, drums,
+//   aux (banjo / mandolin / acoustic 2).
+// Mid-section changes: put a ">" line right before the lyric where it happens.
+//   "> + el: lead fill" adds or changes one; "> - drums" drops one out.
+
+[Verse 1]
+// > vox | bgv | ac | el | bass | drums | aux
+I’m tired of this town, I’ve been toying around with the thought of moving upstate
+Like the hills and the trees are gonna solve anything
+Like the water will clean my slate
+I don’t get mad, I don’t cry when I’m sad
+So nobody can tell
+But the words that I’ve said to myself in my head
+I wouldn’t point them at anyone else
+
+[Chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+You’re a bird in a cage, you’re a mouse in a maze
+Yeah you’re damned when the problem is you
+I feel blessed I feel cursed I’m the best I’m the worst
+I’m a man what more can I do?
+What more can I do
+
+[Lie lie]
+// > vox | bgv | ac | el | bass | drums | aux
+Lie lie lie, lie lie lie lie lie lie
+Lie lie lie lie lie lie lie lie (×2)
+
+[Verse 2]
+// > vox | bgv | ac | el | bass | drums | aux
+I’ve been scrambling around for a queen and a crown
+For a girl to define my mood
+To write her a song I’ll forget when she’s gone
+Then repeat it with somebody new
+I’m a blade in my heel I’m a nail in the wheel
+I’m the rain when the skies are blue
+I’m the glass in the sand I’m the jerk in the band
+I’m the Friday with nothing to do
+
+[Chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+I’m the fog in your mind I’m the chill down your spine
+I’m the dog in the road up ahead
+I’m the black when you blink I’m the spike in your drink
+I’m the words that you wish you had said instead
+
+[Lie lie]
+// > vox | bgv | ac | el | bass | drums | aux
+Lie lie lie, lie lie lie lie lie lie
+Lie lie lie lie lie lie lie lie (×2)
+
+[Bridge]
+// > vox | bgv | ac | el | bass | drums | aux
+I’m tired of this town, I’ve been toying around with the thought of moving out west
+Like the sun and the sea are gonna solve anything
+But it’s better than here I guess
+
+[Lie lie — out]
+// > vox | bgv | ac | el | bass | drums | aux
+Lie lie lie, lie lie lie lie lie lie
+Lie lie lie lie lie lie lie lie (×4)
+Lie lie lie lie lie lie lie (×4)

@@ -1,0 +1,50 @@
+title: Triple Marathon
+artist: Medium Build
+key: A
+recording: demo.mp3
+bpm:
+tags:
+notes:
+
+// HOW TO FILL THIS IN
+// Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only
+//   who plays. Add what they play after a colon: "> vox | ac: strummed 8ths | drums: brushes".
+//   "> all" = every instrument except the singers. It stays that way until the next ">" line.
+//   Ids: vox (vocals), bgv (backing vocals), ac (acoustic), el (electric), bass, drums,
+//   aux (banjo / mandolin / acoustic 2).
+// Mid-section changes: put a ">" line right before the lyric where it happens.
+//   "> + el: lead fill" adds or changes one; "> - drums" drops one out.
+// LYRICS: delete the empty sections below, then paste the lyrics exactly as you copied them.
+//   Lyrics-site format works as-is: [Verse 1] headings, singer names and links get cleaned up.
+
+[Verse 1]
+I've been making lists of things to do when you come back to town
+I've been getting super jealous of the people you're around
+And I wish that I could breathe you in and loosen up my grip
+But not knowing when I'll see you next has got me acting cringe
+
+[Chorus]
+Does it make sense how I need it?
+When I'm blackout, you're a lighthouse
+And it's so basic, I just gotta face it
+Does it make sense how I need it?
+
+[Post-Chorus]
+Tell me that it makes sense
+Tell me that it makes sense
+
+[Verse 2]
+You been getting really good at telling me when I get dumb
+It's so weird to feel like someone knows me, I guess this is love
+And I'm sorry I was such a cunt, I don't know what to do
+I would run a triple marathon just to be close to you
+
+[Chorus]
+Does it make sense how I need it?
+When I'm blackout, you're a lighthouse
+And it's so basic, I just gotta face it
+Does it make sense how I need it?
+
+[Post-Chorus]
+Tell me that it makes sense
+Tell me that it makes sense

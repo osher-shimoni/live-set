@@ -1,0 +1,51 @@
+title: Hannah
+key: F
+demo: demo.m4a
+notes:
+bpm:
+tags:
+
+// HOW TO FILL THIS IN
+// Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only
+//   who plays. Add what they play after a colon: "> vox | ac: strummed 8ths | drums: brushes".
+//   "> all" = every instrument except the singers. It stays that way until the next ">" line.
+//   Ids: vox (vocals), bgv (backing vocals), ac (acoustic), el (electric), bass, drums,
+//   aux (banjo / mandolin / acoustic 2).
+// Mid-section changes: put a ">" line right before the lyric where it happens.
+//   "> + el: lead fill" adds or changes one; "> - drums" drops one out.
+
+[Verse 1]
+// > vox | bgv | ac | el | bass | drums | aux
+Hannah said you’d be home by two
+I waited up for no reason
+That’s something I tend to do
+I’ve always had trouble sleeping
+
+[Chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+Baby it’s a problem I know it now
+I feel it in my chest when the sun goes down
+I’d wait the whole damn night
+Just to make sure you get home fine
+Honey I don’t mind
+
+[Verse 2]
+// > vox | bgv | ac | el | bass | drums | aux
+Expecting something to change
+When I keep crushing my feelings
+This isn’t some type of game
+It ain’t no secret worth keeping
+
+[Chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+Baby it’s a problem I know it now
+I feel it in my chest when the sun comes out
+I’d wait the whole damn night
+Just to make sure you get home fine
+Honey I’d wait the whole damn night
+I don’t mind I don’t mind
+Honey I don’t mind
+
+[Outro]
+// > vox | bgv | ac | el | bass | drums | aux
+Hey hey hey hey (×8)

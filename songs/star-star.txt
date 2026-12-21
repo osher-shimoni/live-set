@@ -1,0 +1,57 @@
+title: Star Star
+artist: The Frames
+key: A
+recording: demo.mp3
+bpm:
+tags:
+notes:
+
+// HOW TO FILL THIS IN
+// Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only
+//   who plays. Add what they play after a colon: "> vox | ac: strummed 8ths | drums: brushes".
+//   "> all" = every instrument except the singers. It stays that way until the next ">" line.
+//   Ids: vox (vocals), bgv (backing vocals), ac (acoustic), el (electric), bass, drums,
+//   aux (banjo / mandolin / acoustic 2).
+// Mid-section changes: put a ">" line right before the lyric where it happens.
+//   "> + el: lead fill" adds or changes one; "> - drums" drops one out.
+// LYRICS: delete the empty sections below, then paste the lyrics exactly as you copied them.
+//   Lyrics-site format works as-is: [Verse 1] headings, singer names and links get cleaned up.
+
+[Refrain]
+Star, star, teach me how to shine
+Shine, teach me so I know what's goin' on in your mind
+'Cause I don't understand these people
+Sayin' the hill's too steep, well
+They talk and talk forever, but they just never climb, oh
+
+[Verse 1]
+Fallin' down into situations, bringin' out the best in you
+Flat on your back, yeah
+And star, you're every word I'm heeding
+Can you help me to see?
+I'm lost in the marsh, yeah
+
+[Refrain]
+Star, star, teach me how to shine
+Shine, teach me so I know what's goin' on in your mind
+'Cause I don't understand these people
+Sayin' the world's asleep, well
+They toss and turn forever, but no rest will they find
+Star, teach me how to shine (Shine)
+Oh
+
+[Break]
+Oh, oh, oh, oh
+Ohh, oh
+
+[Outro]
+Star, star, teach me how to shine
+Shine, teach me so I know what's goin' on in your mind
+Star, star, teach me how to shine
+Shine, teach me so I know what's goin' on in your mind
+Star, star, teach me how to shine
+Shine, teach me so I know what's goin' on in your mind
+Star, star, teach me how to shine
+Shine, teach me so I know what's—
+
+[Instrumental Outro]

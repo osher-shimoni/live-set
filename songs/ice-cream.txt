@@ -1,0 +1,75 @@
+title: Ice Cream
+key: Eb
+recording: demo.m4a
+bpm:
+tags:
+notes:
+
+// HOW TO FILL THIS IN
+// Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only
+//   who plays. Add what they play after a colon: "> vox | ac: strummed 8ths | drums: brushes".
+//   "> all" = every instrument except the singers. It stays that way until the next ">" line.
+//   Ids: vox (vocals), bgv (backing vocals), ac (acoustic), el (electric), bass, drums,
+//   aux (banjo / mandolin / acoustic 2).
+// Mid-section changes: put a ">" line right before the lyric where it happens.
+//   "> + el: lead fill" adds or changes one; "> - drums" drops one out.
+
+[Intro]
+// > vox | bgv | ac | el | bass | drums | aux
+
+[Verse 1]
+// > vox | bgv | ac | el | bass | drums | aux
+I wanna melt from your body heat
+Chew on my cone in the car
+I’ll start to seep through the sides of it
+Then slowly drip down your arm
+Your kiss is sweeter than chocolate
+You chisel into my teeth
+I’ll know that there’s something wrong with it
+When they all fall to my feet
+
+[Chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+Hang tight, you’re looking so sweet at this red light
+Don’t wanna go no where
+I’ll find a reason to fall for you each night
+Over and over
+Face down on the asphalt (losing composure)
+Head first through a brick wall (I wanna get closer)
+
+[Verse 2]
+// > vox | bgv | ac | el | bass | drums | aux
+I’m trying not to start spiraling
+I’m almost out of control
+I feel all cylinders firing
+They’re gunning straight for my soul
+I’m sort of hoping you call me out
+And rip it out of my throat
+If I keep letting this boil up
+I think I’ll probably explode
+
+[Chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+Hang tight, you’re looking so sweet at this red light
+Don’t wanna go no where
+I’ll find a reason to fall for you each night
+Over and over
+Face down on the asphalt (losing composure)
+Head first through a brick wall (I wanna get closer)
+
+[Bridge]
+// > vox | bgv | ac | el | bass | drums | aux
+I’m taking the red line
+To get stoned on a red eye
+I don’t like it when I can’t speak my truth
+I think it’s over when I’m not right next to you
+
+[Chorus — dropout]
+// > vox | bgv | ac | el | bass | drums | aux
+Hang tight, you’re looking so sweet at this red light
+Don’t wanna go no where
+I’ll find a reason to fall for you each night
+Over and over
+(All in)
+Face down on the asphalt (losing composure)
+Head first through a brick wall (I wanna get closer)

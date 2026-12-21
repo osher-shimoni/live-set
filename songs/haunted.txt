@@ -1,0 +1,73 @@
+title: Haunted
+key: A
+recording: demo.m4a
+bpm:
+tags:
+notes:
+
+// HOW TO FILL THIS IN
+// Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only
+//   who plays. Add what they play after a colon: "> vox | ac: strummed 8ths | drums: brushes".
+//   "> all" = every instrument except the singers. It stays that way until the next ">" line.
+//   Ids: vox (vocals), bgv (backing vocals), ac (acoustic), el (electric), bass, drums,
+//   aux (banjo / mandolin / acoustic 2).
+// Mid-section changes: put a ">" line right before the lyric where it happens.
+//   "> + el: lead fill" adds or changes one; "> - drums" drops one out.
+
+[Verse 1]
+// > vox | bgv | ac | el | bass | drums | aux
+I’m still scared of flying
+Beginning and the end
+I guess I’m scared of dying
+Falling off the edge
+Head pressed on the glass
+Taking off from Logan
+A baby in the back
+And everybody knows it
+
+[Chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+Everybody’s full of poison
+In their livers and their hearts
+You can hear it in their voices
+And see it in their scars
+And I’m trying not to notice
+The shadows in the dark
+But the door is always closing
+And you’re never that far
+
+[Verse 2]
+// > vox | bgv | ac | el | bass | drums | aux
+Sixteen hours straight
+Finally getting to me
+Can’t sleep on a plane
+And I hate watching movies
+So I guess I’m gonna write
+About something important
+And make it all rhyme
+Like I’m some kind of poet
+
+[Chorus]
+// > vox | bgv | ac | el | bass | drums | aux
+Everybody’s full of poison
+In their livers and their hearts
+You can hear it in their voices
+And see it in their scars
+And I’m trying not to notice
+The shadows in the dark
+But the door is always closing
+And you’re never that far
+
+[Bridge]
+// > vox | bgv | ac | el | bass | drums | aux
+Baby you could kill me
+Shoot me in my chest
+’Cause I am just as guilty
+And broken as the rest
+Why am I so honest
+When everybody lies
+A place is never haunted
+Until somebody dies
+
+[Breakdown]
+// > vox | bgv | ac | el | bass | drums | aux

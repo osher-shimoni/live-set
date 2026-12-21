@@ -1,0 +1,56 @@
+title: Michigan
+artist: The Milk Carton Kids
+key: A
+recording: demo.mp3
+bpm:
+tags:
+notes:
+
+// HOW TO FILL THIS IN
+// Arrangement: under a section, delete the "// " in front of its "> ..." line and keep only
+//   who plays. Add what they play after a colon: "> vox | ac: strummed 8ths | drums: brushes".
+//   "> all" = every instrument except the singers. It stays that way until the next ">" line.
+//   Ids: vox (vocals), bgv (backing vocals), ac (acoustic), el (electric), bass, drums,
+//   aux (banjo / mandolin / acoustic 2).
+// Mid-section changes: put a ">" line right before the lyric where it happens.
+//   "> + el: lead fill" adds or changes one; "> - drums" drops one out.
+// LYRICS: delete the empty sections below, then paste the lyrics exactly as you copied them.
+//   Lyrics-site format works as-is: [Verse 1] headings, singer names and links get cleaned up.
+
+[Verse 1]
+The clouds move over Pontiac skies 
+Their silent thunder matches mine
+I know this feeling from long ago
+I wondered, was it gone? But now I know
+
+[Pre-Chorus]
+So when she calls, don't send her my way
+When it hurts, you'll know it's the right thing
+
+[Chorus]
+Michigan's in the rear-view now
+Keep your hands where I could see 'em
+You took the words right out my mouth
+When you knew that I would need 'em
+What am I supposed to do now?
+Without you
+Without you
+
+[Verse 2]
+It's unannounced like you'd expect it
+I'm on broke down brake lines and Motown records
+And all that's left is a blind reflection
+But you know what's coming and you regret it
+
+[Pre-Chorus]
+So when she calls, don't send her my way
+When it hurts most it's the right thing
+
+[Chorus]
+Michigan's in the rear-view now
+Keep your hands where I could see 'em
+You took the words right out my mouth
+When you knew that I would need 'em
+What am I supposed to do now?
+Without you
+Without you
