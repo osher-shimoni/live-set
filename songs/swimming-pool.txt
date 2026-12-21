@@ -1,5 +1,6 @@
 title: Swimming Pool
 key: B
+recording key: B
 recording: demo.m4a
 bpm:
 tags:

@@ -1,5 +1,6 @@
 title: Ice Cream
 key: Eb
+recording key: Eb
 recording: demo.m4a
 bpm:
 tags:
