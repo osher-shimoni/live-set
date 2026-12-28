@@ -12,7 +12,7 @@ const ICON = {
   play: '<svg width="10" height="12" viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>',
   pause: '<svg width="10" height="12" viewBox="0 0 10 12"><rect width="3" height="12" fill="currentColor"/><rect x="7" width="3" height="12" fill="currentColor"/></svg>',
 };
-const demo = { a: null, src: '' };
+const demo = { a: null, key: '', list: [] };
 
 // default colours by instrument name, so the song file can skip them
 const PALETTE = [[/vox|voc|sing|lead ?v/i, '#d98c86'], [/bgv|harm|back/i, '#c9a3b4'], [/gtr|guit/i, '#c9a46e'], [/bass/i, '#7f9fc4'],
@@ -24,7 +24,7 @@ const colourFor = (id, i) => (PALETTE.find(([re]) => re.test(id)) || [0, EXTRA[i
 // ---------- song file parser ----------
 // See README.md for the format.
 function parseSong(text, file, roster = []) {
-  const song = { file, meta: {}, notes: [], instruments: roster.map(x => ({ ...x })), sections: [] };
+  const song = { file, meta: {}, notes: [], tracks: [], instruments: roster.map(x => ({ ...x })), sections: [] };
   const inst = id => {
     let x = song.instruments.find(i => i.id === id);
     if (!x) { x = { id, name: id, color: colourFor(id, song.instruments.length) }; song.instruments.push(x); }
@@ -50,6 +50,11 @@ function parseSong(text, file, roster = []) {
       if (m) {
         const k = m[1].trim().toLowerCase();
         if (k === 'note' || k === 'notes') { if (m[2].trim()) song.notes.push(m[2].trim()); }
+        else if (k === 'demo' || k === 'recording') {
+          // "demo: file | label" can be repeated, one player per line
+          const [f, label] = m[2].split('|').map(x => x.trim());
+          if (f) song.tracks.push({ file: f, label: label || (k === 'demo' ? 'Demo' : 'Recording'), named: !!label });
+        }
         else song.meta[k] = m[2];
       }
       continue;
@@ -250,15 +255,15 @@ function renderSong(song) {
           <div class="facts">${[song.cover ? song.meta.artist : 'Original', ...song.tags, song.meta.bpm && song.meta.bpm + ' bpm', song.meta.time, song.meta.length].filter(Boolean).map(esc).join('  ·  ')}</div>
         </div>
       </div>
-      ${song.meta.demo || song.meta.recording ? `<div class="demo">
-        <button id="dplay" aria-label="Play demo">${ICON.play}</button>
-        <span class="dl">${song.meta.demo ? 'Demo' : 'Recording'}</span>
-        <input id="dseek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek demo">
-        <span id="dtime">0:00</span>
-      </div>` : ''}
+      ${song.tracks.map(t => `<div class="demo${t.named ? ' named' : ''}">
+        <button class="dplay" aria-label="Play ${esc(t.label)}">${ICON.play}</button>
+        <span class="dl">${esc(t.label)}</span>
+        <input class="dseek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek ${esc(t.label)}">
+        <span class="dtime">0:00</span>
+      </div>`).join('')}
       ${(() => {
         const rk = song.meta['recording key'], k = song.meta.key;
-        const list = [...(rk && k && rk !== k ? [`The ${song.meta.demo ? 'demo' : 'recording'} is in ${rk}. We play it in ${k}.`] : []), ...song.notes];
+        const list = [...(rk && k && rk !== k ? [`The ${(song.tracks[0]?.label || 'Recording').toLowerCase()} is in ${rk}. We play it in ${k}.`] : []), ...song.notes];
         return list.length ? `<div class="notes"><h2>Notes</h2><ul>${list.map(n => `<li>${esc(n)}</li>`).join('')}</ul></div>` : '';
       })()}
     </div>
@@ -333,27 +338,40 @@ $('follow').checked = store.get('follow', '1') === '1';
 $('follow').addEventListener('change', () => store.set('follow', $('follow').checked ? '1' : '0'));
 addEventListener('keydown', e => {
   if (!current || e.target.closest('input,select,textarea')) return;
-  if (e.code === 'Space') { e.preventDefault(); if (!mix.buffers.size && demo.a) $('dplay').click(); else mix.playing ? mix.pause() : mix.play(); }
+  if (e.code === 'Space') { e.preventDefault(); if (!mix.buffers.size && demo.a) demo.toggle(); else mix.playing ? mix.pause() : mix.play(); }
 });
 
-// full-song demo player at the top of a song
+// full-song players at the top of a song, one per "demo:" or "recording:" line
 function setupDemo(song) {
-  // a song has one player: "demo:" (labelled Demo) or "recording:" (labelled Recording)
-  const file = song.meta.demo || song.meta.recording;
-  const src = file ? 'stems/' + (song.meta.stems || song.id).replace(/\/$/, '') + '/' + file : '';
-  if (demo.src !== src) { demo.a?.pause(); demo.a = src ? new Audio(src) : null; demo.src = src; if (demo.a) demo.a.preload = 'metadata'; }
-  const a = demo.a;
-  if (!a) return;
-  const btn = $('dplay'), seek = $('dseek'), tm = $('dtime');
-  let drag = false;
-  const icon = () => { btn.innerHTML = a.paused ? ICON.play : ICON.pause; btn.setAttribute('aria-label', a.paused ? 'Play demo' : 'Pause demo'); };
-  const upd = () => { seek.max = a.duration || 100; if (!drag) seek.value = a.currentTime; tm.textContent = fmt(a.currentTime) + ' / ' + fmt(a.duration || 0); };
-  a.onloadedmetadata = upd; a.ontimeupdate = upd; a.onplay = a.onpause = a.onended = icon;
-  a.onerror = () => { tm.textContent = 'Demo not found'; };
-  btn.onclick = () => { if (a.paused) { mix.pause(); a.play().catch(() => toast("Couldn't play the demo")); } else a.pause(); };
-  seek.oninput = () => { drag = true; tm.textContent = fmt(+seek.value) + ' / ' + fmt(a.duration || 0); };
-  seek.onchange = () => { drag = false; a.currentTime = +seek.value; };
-  icon(); upd();
+  const dir = 'stems/' + (song.meta.stems || song.id).replace(/\/$/, '') + '/';
+  const key = song.tracks.map(t => dir + t.file).join('|');
+  if (demo.key !== key) {
+    demo.a?.pause();
+    demo.list = song.tracks.map(t => { const a = new Audio(dir + t.file); a.preload = 'metadata'; return a; });
+    demo.a = demo.list[0] || null; // the one the space bar controls: last played, else the first
+    demo.key = key;
+  }
+  const toggle = a => {
+    if (!a.paused) { a.pause(); return; }
+    mix.pause();
+    demo.list.forEach(o => { if (o !== a) o.pause(); });
+    demo.a = a;
+    a.play().catch(() => toast("Couldn't play this recording"));
+  };
+  demo.toggle = () => toggle(demo.a);
+  document.querySelectorAll('.demo').forEach((el, n) => {
+    const a = demo.list[n], label = song.tracks[n].label;
+    const btn = el.querySelector('.dplay'), seek = el.querySelector('.dseek'), tm = el.querySelector('.dtime');
+    let drag = false;
+    const icon = () => { btn.innerHTML = a.paused ? ICON.play : ICON.pause; btn.setAttribute('aria-label', (a.paused ? 'Play ' : 'Pause ') + label); };
+    const upd = () => { seek.max = a.duration || 100; if (!drag) seek.value = a.currentTime; tm.textContent = fmt(drag ? +seek.value : a.currentTime) + ' / ' + fmt(a.duration || 0); };
+    a.onloadedmetadata = upd; a.ontimeupdate = upd; a.onplay = a.onpause = a.onended = icon;
+    a.onerror = () => { tm.textContent = 'Not found'; };
+    btn.onclick = () => toggle(a);
+    seek.oninput = () => { drag = true; upd(); };
+    seek.onchange = () => { drag = false; a.currentTime = +seek.value; };
+    icon(); upd();
+  });
 }
 
 // re-draw the sheet without reloading stems (used when "My part" changes)

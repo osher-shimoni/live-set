@@ -47,7 +47,8 @@ bpm: 96
 length: 3:40
 notes: Anything the band needs to know (count-in, cues…)
 
-demo: demo.m4a
+demo: demo.m4a | Full band demo
+// repeat the demo: line for a second player; the "| label" is optional
 
 instruments:
 // only needed for stems: id | name | colour | stem file
